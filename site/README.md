@@ -13,7 +13,7 @@ HTML estático, sin build ni fuentes externas. Se sirve con nginx desde Dokploy 
 
 ## Publicar una versión
 Sube los instaladores al bucket con estos nombres fijos (panel de R2 → Objects → Upload, o `wrangler r2 object put`):
-`Arachnogit-arm64.dmg`, `Arachnogit-x64.dmg` (y más adelante `Arachnogit-setup.exe`, `Arachnogit.AppImage`). Si sobrescribes un archivo, purga su caché en Cloudflare. Actualiza también el texto "Versión 0.1.0" en ambas páginas.
+`Arachnogit-arm64.dmg`, `Arachnogit-x64.dmg`, `Arachnogit-setup.exe`, `Arachnogit.AppImage`. Si sobrescribes un archivo, purga su caché en Cloudflare. Actualiza también el texto "Versión 0.1.0" en ambas páginas.
 
 - Las funciones y la privacidad se verificaron contra el código; si cambian, actualízalas.
 - `assets/arachnogit-main.png` es una captura de la app: vuelve a tomarla cuando cambie la interfaz.
