@@ -17,3 +17,8 @@ Sube los instaladores al bucket con estos nombres fijos (panel de R2 → Objects
 
 - Las funciones y la privacidad se verificaron contra el código; si cambian, actualízalas.
 - `assets/arachnogit-main.png` es una captura de la app: vuelve a tomarla cuando cambie la interfaz.
+
+## SEO y GEO
+- `index.html`: título, descripción, canonical, Open Graph/Twitter (`assets/og.png`, 1200×630) y JSON-LD (`WebSite`, `SoftwareApplication`, `FAQPage`). El `FAQPage` debe reflejar las preguntas visibles; si cambias la sección Preguntas, actualiza el JSON-LD.
+- `robots.txt` (permite buscadores y bots de IA), `sitemap.xml` y `llms.txt` (resumen para asistentes de IA). Si cambia la versión o las funciones, actualiza `softwareVersion` en el JSON-LD, `llms.txt` y `lastmod` del sitemap.
+- Pendiente fuera del repo: dar de alta el sitio en Google Search Console y Bing Webmaster Tools y enviar `https://arachnogit.soylenin.com/sitemap.xml`.

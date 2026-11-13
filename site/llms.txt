@@ -1,0 +1,34 @@
+# Arachnogit
+
+> Arachnogit es un cliente de git para escritorio (macOS, Windows y Linux), gratuito y sin cuenta ni nube. Muestra el historial como un grafo de carriles de colores, resuelve conflictos por bloques, ofrece rebase interactivo y deshacer, y usa el git y las credenciales ya instalados en el sistema. Es un proyecto personal de Lenin, de uso gratuito; no está afiliado a Git, Software Freedom Conservancy ni GitHub.
+
+Datos clave:
+- Precio: gratis. Sin suscripción, sin cuenta, sin telemetría.
+- Versión actual: 0.1.0.
+- Sistemas: macOS (Apple Silicon e Intel; probado), Windows 64 bits y Linux 64 bits (AppImage; aún sin probar a fondo).
+- Requisitos: git instalado. GitHub CLI (gh) opcional, para issues, pull requests y Actions.
+- Privacidad: no tiene servidor propio ni abre puertos; solo pide las fotos de los autores a Gravatar o GitHub (se pueden apagar en Preferencias) y lo que git ya envía a tu remoto.
+- Idiomas de la interfaz: español e inglés.
+- Código fuente: no es público.
+
+## Páginas
+- [Inicio, funciones y descargas](https://arachnogit.soylenin.com/): descripción, funciones, privacidad, descargas por sistema y preguntas frecuentes.
+
+## Funciones
+- Grafo de ramas con carriles de colores, etiquetas de ramas y tags, avatares, columnas de autor/fecha/SHA, filtros y búsqueda de commits.
+- Preparar cambios por archivo, por bloque o por línea; diff unificado o dividido; blame; historial por archivo; editor integrado.
+- Editor de conflictos con columnas A y B, resultado en vivo y base común (diff3).
+- Rebase interactivo; reescribir el mensaje de un commit; corregir el último commit.
+- Deshacer y rehacer commits, checkouts, rebases, preparar y descartar.
+- Merge, cherry-pick, revert, reset, stash, tags, worktrees, submódulos, Gitflow, clonar, inicializar y aplicar parches.
+- Espacios de trabajo con varios repositorios y pestañas.
+- Issues, pull requests y Actions de GitHub (con GitHub CLI); varias cuentas de GitHub; crear una rama desde un issue.
+- Perfiles de autor con nombre, correo, clave SSH y firma.
+- Paleta de comandos (⌘K), atajos editables, consola git (⌘J).
+- Tema claro, oscuro o del sistema, con diez colores base.
+
+## Descargas
+- [macOS Apple Silicon](https://descargas.soylenin.com/Arachnogit-arm64.dmg)
+- [macOS Intel](https://descargas.soylenin.com/Arachnogit-x64.dmg)
+- [Windows 64 bits](https://descargas.soylenin.com/Arachnogit-setup.exe)
+- [Linux 64 bits (AppImage)](https://descargas.soylenin.com/Arachnogit.AppImage)
