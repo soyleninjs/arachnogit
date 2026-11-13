@@ -1,0 +1,1 @@
+try{var m=localStorage.getItem('gs-theme'),d=!(m==='light'||(m==='system'&&matchMedia('(prefers-color-scheme: light)').matches)),r=document.documentElement,v=JSON.parse(localStorage.getItem('gs-theme-vars'));r.dataset.theme=d?'dark':'light';r.style.colorScheme=d?'dark':'light';if(v){v=v[d?'dark':'light'];for(var k in v)r.style.setProperty(k,v[k])}}catch(e){}

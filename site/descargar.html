@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<title>Descargar Arachnogit</title>
+<meta name="description" content="Descarga Arachnogit para macOS, Windows o Linux. Gratis, sin cuenta.">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28">Arachnogit</a>
+  <nav aria-label="Principal"><a href="index.html#funciones">Funciones</a><a href="index.html#privacidad">Privacidad</a><a href="index.html#preguntas">Preguntas</a></nav>
+  <a class="btn white" href="descargar.html">Descargar</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="pill"><b>Versión 0.1.0</b> Gratis, sin cuenta</span>
+    <h1>Descarga Arachnogit</h1>
+    <p class="lead">Elige tu sistema. Es gratis, sin cuenta y sin límites.</p>
+  </div>
+</section>
+
+<section class="sec tight">
+  <div class="wrap">
+    <div class="os">
+      <div class="card" id="macos">
+        <span class="tag ok">Probado</span>
+        <h3>macOS</h3>
+        <p>Instalador <code>.dmg</code> para Apple Silicon e Intel.</p>
+        <div class="btns">
+          <a class="btn white lg" href="descargas/Arachnogit-arm64.dmg" download>Apple Silicon (.dmg)</a>
+          <a class="btn line" href="descargas/Arachnogit-x64.dmg" download>Intel (.dmg)</a>
+        </div>
+        <div class="how"><b>Primera vez que lo abras</b>
+          <ol><li>Abre el <code>.dmg</code> y arrastra Arachnogit a Aplicaciones.</li><li>Clic derecho sobre la app y elige <b style="display:inline;font-weight:600">Abrir</b> (aún no está firmada por Apple).</li><li>O en la terminal: <code>xattr -dr com.apple.quarantine /Applications/Arachnogit.app</code></li></ol></div>
+      </div>
+      <div class="card" id="windows">
+        <span class="tag">Experimental</span>
+        <h3>Windows</h3>
+        <p>Instalador <code>.exe</code>. Aún no lo he probado a fondo.</p>
+        <div class="btns"><a class="btn white lg" href="descargas/Arachnogit-setup.exe" download>Descargar (.exe)</a></div>
+        <div class="how"><b>Primera vez que lo abras</b>
+          <ol><li>Ejecuta el instalador.</li><li>Si Windows muestra SmartScreen, pulsa <b style="display:inline;font-weight:600">Más información</b> y luego <b style="display:inline;font-weight:600">Ejecutar de todos modos</b>.</li></ol></div>
+      </div>
+      <div class="card" id="linux">
+        <span class="tag">Experimental</span>
+        <h3>Linux</h3>
+        <p>Archivo <code>.AppImage</code>. Aún no lo he probado a fondo.</p>
+        <div class="btns"><a class="btn white lg" href="descargas/Arachnogit.AppImage" download>Descargar (.AppImage)</a></div>
+        <div class="how"><b>Para ejecutarlo</b>
+          <ol><li>Dale permiso: <code>chmod +x Arachnogit-*.AppImage</code></li><li>Ábrelo con doble clic o desde la terminal.</li></ol></div>
+      </div>
+    </div>
+
+    <div class="req">
+      <div class="card"><h3>Necesitas <code>git</code></h3><p>Arachnogit usa el git de tu sistema, con tus credenciales. Si <code>git --version</code> funciona en tu terminal, estás listo.</p></div>
+      <div class="card"><h3>GitHub CLI es opcional</h3><p>Para ver issues, pull requests y Actions, instala <a class="link" href="https://cli.github.com">GitHub CLI</a> e inicia sesión con <code>gh auth login</code>.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28">Arachnogit</a>
+      <p class="about">Un cliente de git para escritorio, gratis y sin cuenta. Hecho por Lenin como proyecto personal.</p></div>
+    <div><h4>Producto</h4><ul><li><a href="index.html#funciones">Funciones</a></li><li><a href="index.html#privacidad">Privacidad</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
+    <div><h4>Descargar</h4><ul><li><a href="descargar.html#macos">macOS</a></li><li><a href="descargar.html#windows">Windows</a></li><li><a href="descargar.html#linux">Linux</a></li></ul></div>
+  </div>
+  <div class="legal"><p>© Arachnogit. Proyecto personal y gratuito.</p><p>Git es una marca de Software Freedom Conservancy y GitHub de GitHub, Inc. Arachnogit es un proyecto independiente y no está afiliado a ellas.</p></div>
+</div></footer>
+</body>
+</html>
