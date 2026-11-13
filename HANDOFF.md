@@ -28,7 +28,9 @@ Regla fija: **todo cambio se prueba y se empaqueta antes de darlo por terminado.
    Cerrar con `pkill -f "Arachnogit.app/Contents"`. Ejecutar el binario directo muestra errores que `open` oculta.
 6. **Versión**: subir `version` en `package.json` si es una entrega nueva.
 
-## Instalación (sin firma)
+## Instalación (sin firma de Apple)
+`package.json` firma ad-hoc (`mac.identity: "-"`, `hardenedRuntime: false`): sin eso la firma original de Electron queda inválida y macOS dice "está dañado". Sigue sin notarizar: el usuario debe quitar la cuarentena (`xattr`) o usar Ajustes > Privacidad y seguridad > Abrir igualmente. Para evitarlo hace falta Apple Developer ID + notarización.
+
 Abrir el .dmg, arrastrar a Aplicaciones, primera vez clic derecho → Abrir, o `xattr -dr com.apple.quarantine /Applications/Arachnogit.app`.
 
 ## Trampas conocidas
