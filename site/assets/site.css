@@ -96,7 +96,7 @@ footer{margin-top:160px;border-top:1px solid var(--edge);padding:80px 0 64px}
 .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px}
 footer .brand{margin:0 0 16px}
 footer .about{font-size:14px;line-height:1.6;color:var(--quiet);max-width:300px}
-footer h4{margin:0 0 20px;font:500 14px/20px var(--font);color:var(--white)}
+footer .fh{margin:0 0 20px;font:500 14px/20px var(--font);color:var(--white)}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 footer li a{font-size:14px;color:var(--mist);text-decoration:none}footer li a:hover{color:var(--white)}
 .legal{margin-top:64px;padding-top:32px;border-top:1px solid var(--edge);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13px;line-height:1.6;color:var(--quiet)}
