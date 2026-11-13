@@ -83,13 +83,19 @@ export async function handle(method, path, params = {}) {
 export function watchRepo(repoPath, onChange) {
   const repo = expand(repoPath)
   if (!(repo && existsSync(join(repo, '.git')))) return () => {}
-  let t
-  const w = watch(repo, { recursive: true }, (_, f0) => {
-    const f = fwd(f0)
-    if (!f || /(^|\/)node_modules\//.test(f) || /^\.git\/(objects|logs)\//.test(f) || f.endsWith('.lock')) return
-    clearTimeout(t)
-    t = setTimeout(onChange, 250)
-  })
-  w.on('error', () => {})
-  return () => { w.close(); clearTimeout(t) }
+  let t, retry, w, stopped = false
+  // watch() throws synchronously (e.g. EINTR while macOS asks for access to Documents the first time): retry, never crash the main process
+  const start = tries => {
+    try {
+      w = watch(repo, { recursive: true }, (_, f0) => {
+        const f = fwd(f0)
+        if (!f || /(^|\/)node_modules\//.test(f) || /^\.git\/(objects|logs)\//.test(f) || f.endsWith('.lock')) return
+        clearTimeout(t)
+        t = setTimeout(onChange, 250)
+      })
+      w.on('error', () => {})
+    } catch { if (!stopped && tries > 0) retry = setTimeout(() => start(tries - 1), 1500) }
+  }
+  start(4)
+  return () => { stopped = true; clearTimeout(retry); w?.close(); clearTimeout(t) }
 }
